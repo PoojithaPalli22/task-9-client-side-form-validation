@@ -1,3 +1,4 @@
+<img width="1920" height="925" alt="Screenshot " src="https://github.com/user-attachments/assets/d6ac0171-4a9b-4d5c-869d-d0a4c8f60a56" />
 # Task 9: Client-Side Form Validation Using JavaScript
 
 ## Description
